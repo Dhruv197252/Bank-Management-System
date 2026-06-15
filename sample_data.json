@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Sample User",
+        "age": 18,
+        "email": "sample@example.com",
+        "pin": 1234,
+        "accountNo.": "ABC12345",
+        "balance": 1000
+    }
+]
